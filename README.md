@@ -8,7 +8,7 @@
 [![pytorch](https://img.shields.io/badge/-PyTorch_2.4-ee4c2c?logo=pytorch&logoColor=white)](https://pytorch.org/get-started/locally/)
 [![lightning](https://img.shields.io/badge/-Lightning_2.5-792ee5?logo=lightning&logoColor=white)](https://lightning.ai/docs/pytorch/stable/)
 [![hydra](https://img.shields.io/badge/-Hydra_1.3-006577?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAcCAMAAABF0y%2BmAAAAIGNIUk0AAHomAACAhAAA%2BgAAAIDoAAB1MAAA6mAAADqYAAAXcJy6UTwAAAB7UExURQAAABNwgxRwgTGBlARneniqsz2Jl4S0vWmfqrHO1AprfQ5tgMzg5Nzq7SZ8jxl0iEKNo1qbtGejvFOWqxl0hPz9%2Fcfd4WymwDWEmXSrwpa%2Fx%2B309kuSqCV7kECLmht0iBZyhYyzwQVneSl%2Bkxp0iD2KoF%2Bet4yrscbR0zfIr%2BcAAAABdFJOUwBA5thmAAAAAWJLR0QAiAUdSAAAAAd0SU1FB%2BoICQ46C46WvPQAAAFBSURBVCjPhdLbeoMgDABgKXWeqoVklqzDqVAP7%2F%2BEk3qgdBfLFfp%2FSUg0iv4LdvJnfn7D%2BMOfkzS0UxZHUc4YKxxeigCLS1ldhQSJomJJ%2BRngOatvCMoFICEL66Z1XX6pNYDekN2%2Fs%2BW9FAJAI51CJJcH%2BpZpfS%2BxCbAC11HGdQ2U1Qnlr9g8u%2BHPvY7bLut10JU%2FUZruFpNJJNhXpPWe1sQaiFDJxx9UkgSotf3V47CNCGoPWYUoNUrl9agsNvSZSultFWe91hx85jjIbsV8Qd1YPAiJjODb98Rl3URerbEWNywcpoR2LzsYrqB6wYmjaLdcEPK4ULFk0IS07E%2FvF8Z9lAIc9lZyY6ybB0Zx7J4tz8OUCRobw5uu4RU7PlrRLiimGVoNI%2Fi9rZNYh%2FHctw%2FSTf6GfNBKpHNvozz8Z38BX7cmFbu2T9kAAAAASUVORK5CYII%3D)](https://hydra.cc/)
-[![pre-commit](https://img.shields.io/badge/-pre--commit-fab040?logo=precommit&logoColor=white)](.pre-commit-config.yaml)
+[![pre-commit](https://img.shields.io/badge/-pre--commit-fab040?logo=precommit&logoColor=white)](https://github.com/sciai-lab/structures25/blob/main/.pre-commit-config.yaml)
 
 </div>
 
