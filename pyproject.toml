@@ -51,6 +51,7 @@ dependencies = [
     "torch-geometric==2.6.1",
     "e3nn",
     "torchmetrics>=0.0.0,<1.0.0",
+    "setuptools<81",  # torchmetrics<1 imports pkg_resources
     "huggingface_hub==0.*",
 ]
 
