@@ -16,6 +16,7 @@ torch_geometric==2.6.1
 e3nn
 scikit-learn
 torchmetrics==0.*
+setuptools<81  # torchmetrics<1 imports pkg_resources
 geometric
 zarr==2.18.4
 numcodecs==0.15
